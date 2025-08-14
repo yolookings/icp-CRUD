@@ -1,0 +1,26 @@
+{
+  "canisters": {
+    "crud-icp-backend": {
+      "main": "src/crud-icp-backend/main.mo",
+      "type": "motoko"
+    },
+    "crud-icp-frontend": {
+      "dependencies": [
+        "crud-icp-backend"
+      ],
+      "source": [
+        "src/crud-icp-frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "crud-icp-frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
